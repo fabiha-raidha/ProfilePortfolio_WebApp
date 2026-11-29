@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fabiha Raidha Khan | Portfolio & Blog</title>
+  <meta name="description" content="Personal Profile, Portfolio, and Blog of Fabiha Raidha Khan — AI Enthusiast, Cybersecurity Governance, Legal Researcher, and Full-Stack Developer.">
+  
+  <!-- Google Fonts & Stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       Navigation Bar
+       ========================================================================= -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-brand">
+        <div class="nav-avatar-icon">FK</div>
+        <div class="nav-brand-text">
+          <span class="nav-brand-name">Fabiha Raidha Khan</span>
+          <span class="nav-brand-sub">AI &bull; Cybersecurity &bull; Law</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation">&#9776;</button>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#projects" class="nav-link">Portfolio</a></li>
+          <li><a href="#blogs" class="nav-link">Blog</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="/manage.html" class="btn btn-outline btn-sm" style="margin-left: 0.5rem;">Admin</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================================
+         Hero Section
+         ========================================================================= -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="badge badge-green">&#9679; Available for Opportunities</span>
+            <span class="location-pill">&#128205; Dhaka, Bangladesh</span>
+          </div>
+
+          <h1 class="hero-title">Fabiha Raidha Khan</h1>
+          <p class="hero-tagline">AI Enthusiast &bull; Cybersecurity &bull; Governance &bull; Legal Research</p>
+          
+          <p class="hero-bio">
+            Interdisciplinary technologist bridging <strong>Computer Science & Engineering</strong> (Independent University, Bangladesh) with <strong>Jurisprudence & Law</strong> (University of London LL.B.). Dedicated to constructing resilient software architectures, shaping ethical AI governance frameworks, and advancing SDG institutional benchmarks.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Portfolio &darr;</a>
+            <a href="https://www.linkedin.com/in/fabiha-raidha-khan-a510243ba" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              LinkedIn Profile
+            </a>
+            <a href="mailto:fraidhahere@gmail.com" class="btn btn-outline">
+              Email Me
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Years Teaching & Mentoring</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">2+</span>
+              <span class="stat-label">Honor Roll Distinctions</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">8.0</span>
+              <span class="stat-label">IELTS Band (Speaking 9.0)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <div class="hero-avatar">FRK</div>
+              <div>
+                <h3 class="hero-card-name">Fabiha Raidha Khan</h3>
+                <p class="hero-card-role">Full-Stack & Policy Researcher</p>
+              </div>
+            </div>
+
+            <div class="hero-meta-list">
+              <div class="meta-row">
+                <span class="meta-label">Primary Fields</span>
+                <span class="meta-value">Computer Science & Law</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">Specializations</span>
+                <span class="meta-value">AI Governance, Cybersecurity</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">Institutional Service</span>
+                <span class="meta-value">IUB Sustainable Committee</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">Academic Honors</span>
+                <span class="meta-value">Dean's & VC's Honor Lists</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">Direct Contact</span>
+                <span class="meta-value" style="font-family: var(--font-mono); font-size: 0.8rem;">fraidhahere@gmail.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         About Section
+         ========================================================================= -->
+    <section class="section-wrapper section-alt" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge">Background & Vision</span>
+          <h2 class="section-title">Where Code Meets Jurisprudence</h2>
+          <p class="section-description">
+            Combining rigorous software engineering principles with statutory regulatory insight to tackle 21st-century technological challenges.
+          </p>
+        </div>
+
+        <div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 1.25rem; font-size: 1.05rem; line-height: 1.8; color: var(--text-muted);">
+          <p>
+            Modern technological progress does not happen in a vacuum. As artificial intelligence models, cloud infrastructures, and automated systems touch every facet of society, understanding both the <em>underlying code</em> and the <em>regulatory implications</em> is no longer optional—it is essential.
+          </p>
+          <p>
+            Currently pursuing dual rigor in <strong>Computer Science and Engineering</strong> at Independent University, Bangladesh (IUB) alongside the <strong>Bachelor of Laws (LL.B.)</strong> from the University of London, my work focuses on developing trustworthy web applications, conducting statutory analysis on cybersecurity and corporate compliance, and driving university-level sustainability metrics aligned with the United Nations Sustainable Development Goals (SDGs).
+          </p>
+          <p>
+            Beyond technical and legal research, I have invested over four years in academic outreach, training high-achieving candidates in IELTS speaking and writing, and mentoring secondary students in O/A Level physics and mathematics.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Skills Section
+         ========================================================================= -->
+    <section class="section-wrapper" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-cyan">Competencies</span>
+          <h2 class="section-title">Technical & Domain Skills</h2>
+          <p class="section-description">Extracted from research engagements, academic distinctions, and instructional roles.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Card 1 -->
+          <div class="skill-card">
+            <div class="skill-icon-header">
+              <div class="skill-icon">&#9878;</div>
+              <h3 class="skill-title">AI & Governance</h3>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">
+              Analyzing ethical AI frameworks, algorithmic transparency, automated decision audits, and technology human rights policy.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-pill">AI Ethics</span>
+              <span class="skill-pill">Algorithmic Audits</span>
+              <span class="skill-pill">Policy Briefs</span>
+              <span class="skill-pill">Responsible AI</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 2 -->
+          <div class="skill-card">
+            <div class="skill-icon-header">
+              <div class="skill-icon">&#128274;</div>
+              <h3 class="skill-title">Cybersecurity & Law</h3>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">
+              Data privacy compliance, statutory admiralty and corporate law indexing, cyber regulations, and legal knowledgebases.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-pill">Cyber Regulations</span>
+              <span class="skill-pill">Corporate Law</span>
+              <span class="skill-pill">Admiralty Law</span>
+              <span class="skill-pill">Data Protection</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 3 -->
+          <div class="skill-card">
+            <div class="skill-icon-header">
+              <div class="skill-icon">&#128187;</div>
+              <h3 class="skill-title">Full-Stack Web</h3>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">
+              Building clean, responsive web applications with semantic HTML5, modern CSS3, Vanilla JS, Node.js, Express, and MySQL.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-pill">HTML5 / CSS3</span>
+              <span class="skill-pill">Vanilla JavaScript</span>
+              <span class="skill-pill">Node.js</span>
+              <span class="skill-pill">Express REST API</span>
+              <span class="skill-pill">MySQL Database</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 4 -->
+          <div class="skill-card">
+            <div class="skill-icon-header">
+              <div class="skill-icon">&#127793;</div>
+              <h3 class="skill-title">SDGs & Higher Ed</h3>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">
+              University ranking methodologies, institutional policy documents, outreach strategy, and student welfare initiatives.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-pill">UN SDGs</span>
+              <span class="skill-pill">University Ranking</span>
+              <span class="skill-pill">Student Welfare</span>
+              <span class="skill-pill">Strategic Reports</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 5 -->
+          <div class="skill-card">
+            <div class="skill-icon-header">
+              <div class="skill-icon">&#128218;</div>
+              <h3 class="skill-title">Teaching & Outreach</h3>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">
+              Pedagogical design, advanced IELTS instruction (Band 8.0/9.0), STEM O/A Level physics and mathematics mentoring.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-pill">IELTS Instruction</span>
+              <span class="skill-pill">A/O Level STEM</span>
+              <span class="skill-pill">Curriculum Delivery</span>
+              <span class="skill-pill">Evaluation (99%)</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 6 -->
+          <div class="skill-card">
+            <div class="skill-icon-header">
+              <div class="skill-icon">&#9997;</div>
+              <h3 class="skill-title">Writing & Publishing</h3>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">
+              Contracted creative web novel author, digital publishing workflows, audio asset synchronization, and bilingual editing.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-pill">Webnovel Author</span>
+              <span class="skill-pill">Digital Editorial</span>
+              <span class="skill-pill">Bilingual Curation</span>
+              <span class="skill-pill">Narrative Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Experience & Education Dual Section
+         ========================================================================= -->
+    <section class="section-wrapper section-alt" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-purple">Career & Academia</span>
+          <h2 class="section-title">Experience & Education</h2>
+          <p class="section-description">A proven track record in institutional governance, legal research, and technical education.</p>
+        </div>
+
+        <div class="timeline-dual-grid">
+          <!-- Experience Column -->
+          <div class="timeline-column">
+            <div class="column-header">
+              <span style="font-size: 1.4rem;">&#128188;</span>
+              <h3>Professional Experience</h3>
+            </div>
+
+            <div class="timeline">
+              <!-- Item 1 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <div class="timeline-period">April 2026 &ndash; Present</div>
+                  <h4 class="timeline-role">Student Representative &ndash; IUB Sustainable Committee</h4>
+                  <div class="timeline-company">Independent University, Bangladesh (2026 &ndash; 2028)</div>
+                  <ul class="timeline-details">
+                    <li>Serving on the institutional committee driving campus-wide sustainable policy.</li>
+                    <li>Aligning university academic and operational targets with UN Sustainable Development Goals.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <div class="timeline-period">March 2026 &ndash; Present</div>
+                  <h4 class="timeline-role">Student-on-Duty (SoD) &ndash; Office of the Pro-Vice Chancellor</h4>
+                  <div class="timeline-company">Independent University, Bangladesh</div>
+                  <ul class="timeline-details">
+                    <li>Conducting research on university ranking indicators and advancement of SDGs.</li>
+                    <li>Drafting strategic reports, policy recommendations, and documentation for international ranking bodies.</li>
+                    <li>Assisting the Outreach division and coordinating engagements for visiting foreign scholars.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <div class="timeline-period">August 2023 &ndash; Present (3+ Years)</div>
+                  <h4 class="timeline-role">Contractual Writer</h4>
+                  <div class="timeline-company">Webnovel</div>
+                  <ul class="timeline-details">
+                    <li>Contracted author responsible for digital web fiction serialization and narrative pacing.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Item 4 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <div class="timeline-period">August 2022 &ndash; Present (4+ Years)</div>
+                  <h4 class="timeline-role">IELTS Instructor</h4>
+                  <div class="timeline-company">Mentors'</div>
+                  <ul class="timeline-details">
+                    <li>Personal Overall Band score of 8.0 with a 9.0 in the Speaking component.</li>
+                    <li>Conducting comprehensive instruction across Reading, Writing, Listening, and Speaking modules.</li>
+                    <li>Consistently rated between 98% and 99% in official institutional student evaluations.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Item 5 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <div class="timeline-period">January 2022 &ndash; Present (4+ Years)</div>
+                  <h4 class="timeline-role">Teaching Assistant</h4>
+                  <div class="timeline-company">Study Hub</div>
+                  <ul class="timeline-details">
+                    <li>Evaluating O Level and A Level Physics, Mathematics, and English examination papers.</li>
+                    <li>Authoring and compiling comprehensive revision notes for Cambridge/Edexcel candidates.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Item 6 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <div class="timeline-period">March 2025 &ndash; May 2025</div>
+                  <h4 class="timeline-role">Legal Research Intern</h4>
+                  <div class="timeline-company">Tech Global Institute</div>
+                  <ul class="timeline-details">
+                    <li>Researched international human rights jurisprudence and technology law frameworks.</li>
+                    <li>Analyzed AI and regulatory policy landscapes, translating complex doctrine for public audiences.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Item 7 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <div class="timeline-period">July 2024 &ndash; January 2025</div>
+                  <h4 class="timeline-role">Intern</h4>
+                  <div class="timeline-company">Tanjib Alam and Associates</div>
+                  <ul class="timeline-details">
+                    <li>Conducted statutory research across corporate and maritime legal domains.</li>
+                    <li>Compiled comprehensive digital database for Company Law and Admiralty Law.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Item 8 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <div class="timeline-period">June 2021 &ndash; July 2021</div>
+                  <h4 class="timeline-role">Summer Intern</h4>
+                  <div class="timeline-company">CholPori</div>
+                  <ul class="timeline-details">
+                    <li>Managed digital asset ingestion of e-books, illustrations, and synchronized audiobooks.</li>
+                    <li>Edited over 5 English and 4 Bengali children's books and facilitated bilateral book clubs.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Column -->
+          <div class="timeline-column" id="education">
+            <div class="column-header">
+              <span style="font-size: 1.4rem;">&#127891;</span>
+              <h3>Academic Education</h3>
+            </div>
+
+            <div class="timeline">
+              <!-- Degree 1 -->
+              <div class="timeline-item">
+                <div class="timeline-dot education"></div>
+                <div class="timeline-card">
+                  <div class="timeline-period">2022 &ndash; Present</div>
+                  <h4 class="timeline-role">Computer Science and Engineering</h4>
+                  <div class="timeline-company">Independent University, Bangladesh</div>
+                  <p style="font-size: 0.85rem; color: var(--text-muted);">
+                    Focusing on algorithm design, database management systems, full-stack development, and computational security.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Degree 2 -->
+              <div class="timeline-item">
+                <div class="timeline-dot education"></div>
+                <div class="timeline-card">
+                  <div class="timeline-period">January 2023 &ndash; Present</div>
+                  <h4 class="timeline-role">Bachelor of Laws (LL.B.)</h4>
+                  <div class="timeline-company">University of London</div>
+                  <p style="font-size: 0.85rem; color: var(--text-muted);">
+                    Comprehensive legal syllabus encompassing statutory interpretation, international cyber governance, corporate liability, and human rights.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Degree 3 -->
+              <div class="timeline-item">
+                <div class="timeline-dot education"></div>
+                <div class="timeline-card">
+                  <div class="timeline-period">Completed June 2022</div>
+                  <h4 class="timeline-role">General Certificate of Education: A' Levels</h4>
+                  <div class="timeline-company">Scholastica</div>
+                  <p style="font-size: 0.85rem; color: var(--text-muted);">
+                    Advanced secondary study in mathematics and natural sciences with rigorous analytical preparation.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Degree 4 -->
+              <div class="timeline-item">
+                <div class="timeline-dot education"></div>
+                <div class="timeline-card">
+                  <div class="timeline-period">Completed June 2020</div>
+                  <h4 class="timeline-role">General Certificate of Education: O' Levels</h4>
+                  <div class="timeline-company">Scholastica</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Honors Banner -->
+            <div class="honors-banner">
+              <h4>&#127942; Honors & Academic Awards</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+                Recognized for sustained scholastic excellence throughout university coursework:
+              </p>
+              <div class="honors-tags">
+                <span class="badge badge-green">&#10004; Dean's Honor List</span>
+                <span class="badge badge-cyan">&#10004; Vice Chancellor's List</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Portfolio / Projects Section (Dynamic MySQL REST API)
+         ========================================================================= -->
+    <section class="section-wrapper" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-green">Live REST API</span>
+          <h2 class="section-title">Projects & Portfolio</h2>
+          <p class="section-description">
+            Retrieved asynchronously from MySQL via Express <code>GET /api/projects</code> and rendered dynamically into the DOM.
+          </p>
+        </div>
+
+        <div class="portfolio-controls">
+          <div class="filter-group" id="categoryFilters">
+            <!-- Dynamic Category Filter Buttons injected by app.js -->
+          </div>
+          <a href="/manage.html" class="btn btn-primary btn-sm">+ Add Project</a>
+        </div>
+
+        <!-- Dynamic Grid populated via fetch() -->
+        <div class="projects-grid" id="projectsContainer">
+          <!-- Injected via JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Blog Section (Dynamic MySQL REST API)
+         ========================================================================= -->
+    <section class="section-wrapper section-alt" id="blogs">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-cyan">Thoughts & Publications</span>
+          <h2 class="section-title">Latest Articles & Essays</h2>
+          <p class="section-description">
+            Perspectives on AI governance, cybersecurity, pedagogy, and international policy served directly from MySQL.
+          </p>
+        </div>
+
+        <!-- Dynamic Blog Grid populated via fetch() -->
+        <div class="blogs-grid" id="blogsContainer">
+          <!-- Injected via JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Contact Section
+         ========================================================================= -->
+    <section class="section-wrapper" id="contact">
+      <div class="container">
+        <div class="contact-card-box">
+          <span class="badge badge-purple" style="margin-bottom: 1rem;">Let's Connect</span>
+          <h3>Get In Touch</h3>
+          <p style="max-width: 580px; margin: 0 auto; line-height: 1.7;">
+            Whether you are interested in discussing AI governance frameworks, technological policy research, educational initiatives, or collaborative web development opportunities, feel free to reach out.
+          </p>
+
+          <div class="contact-channels">
+            <a href="mailto:fraidhahere@gmail.com" class="btn btn-primary">
+              &#9993; fraidhahere@gmail.com
+            </a>
+            <a href="https://www.linkedin.com/in/fabiha-raidha-khan-a510243ba" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              LinkedIn &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       Footer
+       ========================================================================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <strong>Fabiha Raidha Khan</strong> &mdash; Full-Stack Web Profile &amp; Research Portfolio
+      </div>
+      <div>
+        Built with semantic HTML5, CSS3, Vanilla JS, Node.js (Express), and MySQL.
+      </div>
+      <div>
+        <a href="/manage.html" class="footer-admin-link">
+          Admin
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       Generic Interactive Modal (For Project Details and Full Blog Reading)
+       ========================================================================= -->
+  <div class="modal-overlay" id="detailsModal" role="dialog" aria-modal="true">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 id="modalTitle">Modal Details</h3>
+        <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close dialog">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Injected via JavaScript -->
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary btn-sm" onclick="document.getElementById('detailsModal').classList.remove('active')">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Frontend Controller Script -->
+  <script src="js/app.js"></script>
+</body>
+</html>

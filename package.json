@@ -1,0 +1,25 @@
+{
+  "name": "fabiha-portfolio-web-app",
+  "version": "1.0.0",
+  "description": "Personal profile, portfolio, and blog web application with Node.js, Express, and MySQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "blog",
+    "express",
+    "mysql",
+    "vanilla-js"
+  ],
+  "author": "Fabiha Raidha Khan",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.9.7"
+  }
+}

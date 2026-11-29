@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin CRUD Dashboard | Fabiha Raidha Khan</title>
+  
+  <!-- Google Fonts & Stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="/index.html" class="nav-brand">
+        <div class="nav-avatar-icon" style="background: linear-gradient(135deg, #10b981 0%, #06b6d4 100%);">AD</div>
+        <div class="nav-brand-text">
+          <span class="nav-brand-name">Management Console</span>
+          <span class="nav-brand-sub">MySQL REST API CRUD Operations</span>
+        </div>
+      </a>
+
+      <div class="nav-actions">
+        <a href="/index.html" class="btn btn-outline btn-sm">&larr; View Public Portfolio</a>
+        <button id="adminLogoutBtn" class="btn btn-secondary btn-sm" title="Lock session">&#128274; Lock</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top: 1.5rem; padding-bottom: 3.5rem;">
+    <!-- Dashboard Header -->
+    <div class="admin-header">
+      <div class="admin-header-titles">
+        <h1>Portfolio &amp; Blog Data Management</h1>
+        <p>Create (POST), Read (GET), Update (PUT), and Delete (DELETE) database entries in real time.</p>
+      </div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="admin-stats-bar">
+      <div class="admin-stat-card">
+        <div>
+          <div class="admin-stat-lbl">Database Status</div>
+          <div class="admin-stat-val" id="statDbStatus" style="font-size: 1.25rem; color: var(--accent);">CONNECTING...</div>
+        </div>
+        <span style="font-size: 1.8rem;">&#128190;</span>
+      </div>
+
+      <div class="admin-stat-card">
+        <div>
+          <div class="admin-stat-lbl">Total Projects</div>
+          <div class="admin-stat-val" id="statTotalProjects">0</div>
+        </div>
+        <span style="font-size: 1.8rem;">&#128188;</span>
+      </div>
+
+      <div class="admin-stat-card">
+        <div>
+          <div class="admin-stat-lbl">Total Articles</div>
+          <div class="admin-stat-val" id="statTotalBlogs">0</div>
+        </div>
+        <span style="font-size: 1.8rem;">&#128214;</span>
+      </div>
+    </div>
+
+    <!-- Tab Buttons -->
+    <div class="tabs-nav">
+      <button class="tab-btn active" data-tab="projectsTab">
+        &#128188; Projects Manager (CRUD)
+      </button>
+      <button class="tab-btn" data-tab="blogsTab">
+        &#128214; Blog Posts Manager (CRUD)
+      </button>
+    </div>
+
+    <!-- =======================================================================
+         TAB 1: PROJECTS MANAGER
+         ======================================================================= -->
+    <div class="tab-pane active" id="projectsTab">
+      <div class="manage-grid">
+        <!-- Form Column -->
+        <div class="manage-card" id="projectFormCard">
+          <div class="manage-card-header">
+            <h3 id="projectFormTitle">Add New Project</h3>
+            <span class="badge badge-cyan">POST /api/projects</span>
+          </div>
+
+          <form id="projectForm">
+            <input type="hidden" id="projectId" value="">
+
+            <div class="form-group">
+              <label for="projectTitle">Project Title <span class="req">*</span></label>
+              <input type="text" id="projectTitle" class="form-control" placeholder="e.g. AI Governance Framework" required>
+            </div>
+
+            <div class="form-group">
+              <label for="projectCategory">Category <span class="req">*</span></label>
+              <input type="text" id="projectCategory" class="form-control" placeholder="e.g. AI & Policy, Legal Tech, Web" required>
+            </div>
+
+            <div class="form-group">
+              <label for="projectTechnologies">Technologies (Comma separated) <span class="req">*</span></label>
+              <input type="text" id="projectTechnologies" class="form-control" placeholder="e.g. Node.js, Express, MySQL, Vanilla JS" required>
+            </div>
+
+            <div class="form-group">
+              <label for="projectDescription">Project Description <span class="req">*</span></label>
+              <textarea id="projectDescription" class="form-control" placeholder="Detailed project overview, problem statement, and solution..." required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="projectImageUrl">Cover Image URL (Optional)</label>
+              <input type="url" id="projectImageUrl" class="form-control" placeholder="https://images.unsplash.com/photo-...">
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" id="projectSubmitBtn" class="btn btn-primary" style="flex: 1;">
+                Save Project to Database
+              </button>
+              <button type="button" id="cancelProjectEditBtn" class="btn btn-secondary" style="display: none;">
+                Cancel Edit
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Table Column -->
+        <div class="manage-card">
+          <div class="manage-card-header">
+            <h3>Existing Projects in MySQL</h3>
+            <input type="text" id="searchProjectsInput" class="form-control" placeholder="Filter projects by title..." style="max-width: 220px; font-size: 0.8rem; padding: 0.4rem 0.65rem;">
+          </div>
+
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width: 50px;">ID</th>
+                  <th>Project Details</th>
+                  <th>Category</th>
+                  <th>Created</th>
+                  <th style="width: 140px;">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="projectsTableBody">
+                <!-- Dynamically populated via fetchProjects() -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =======================================================================
+         TAB 2: BLOG POSTS MANAGER
+         ======================================================================= -->
+    <div class="tab-pane" id="blogsTab">
+      <div class="manage-grid">
+        <!-- Form Column -->
+        <div class="manage-card" id="blogFormCard">
+          <div class="manage-card-header">
+            <h3 id="blogFormTitle">Write New Article</h3>
+            <span class="badge badge-purple">POST /api/blogs</span>
+          </div>
+
+          <form id="blogForm">
+            <input type="hidden" id="blogId" value="">
+
+            <div class="form-group">
+              <label for="blogTitle">Article Title <span class="req">*</span></label>
+              <input type="text" id="blogTitle" class="form-control" placeholder="e.g. Bridging Computer Science and Jurisprudence" required>
+            </div>
+
+            <div class="form-group">
+              <label for="blogCategory">Category <span class="req">*</span></label>
+              <input type="text" id="blogCategory" class="form-control" placeholder="e.g. AI Governance, Cybersecurity, EdTech" required>
+            </div>
+
+            <div class="form-group">
+              <label for="blogAuthor">Author</label>
+              <input type="text" id="blogAuthor" class="form-control" value="Fabiha Raidha Khan">
+            </div>
+
+            <div class="form-group">
+              <label for="blogReadTime">Estimated Read Time</label>
+              <input type="text" id="blogReadTime" class="form-control" value="5 min read">
+            </div>
+
+            <div class="form-group">
+              <label for="blogExcerpt">Summary / Excerpt <span class="req">*</span></label>
+              <textarea id="blogExcerpt" class="form-control" style="min-height: 60px;" placeholder="Brief 1-2 sentence preview for the card view..." required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="blogContent">Full Article Content <span class="req">*</span></label>
+              <textarea id="blogContent" class="form-control" style="min-height: 160px;" placeholder="Complete markdown or paragraphs of the article..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" id="blogSubmitBtn" class="btn btn-primary" style="flex: 1;">
+                Publish to MySQL Database
+              </button>
+              <button type="button" id="cancelBlogEditBtn" class="btn btn-secondary" style="display: none;">
+                Cancel Edit
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Table Column -->
+        <div class="manage-card">
+          <div class="manage-card-header">
+            <h3>Existing Articles in MySQL</h3>
+            <input type="text" id="searchBlogsInput" class="form-control" placeholder="Filter articles by title..." style="max-width: 220px; font-size: 0.8rem; padding: 0.4rem 0.65rem;">
+          </div>
+
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width: 50px;">ID</th>
+                  <th>Article &amp; Excerpt</th>
+                  <th>Category</th>
+                  <th>Date</th>
+                  <th style="width: 140px;">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="blogsTableBody">
+                <!-- Dynamically populated via fetchBlogs() -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- =========================================================================
+       Security PIN Modal (Required to Protect Live Database Online)
+       ========================================================================= -->
+  <div class="modal-overlay" id="pinModal" role="dialog" aria-modal="true">
+    <div class="modal-container" style="max-width: 420px;">
+      <div class="modal-header">
+        <h3>&#128274; Admin PIN Authentication</h3>
+      </div>
+      <div class="modal-body">
+        <p style="font-size: 0.9rem; margin-bottom: 1rem; color: var(--text-muted);">
+          This console is protected. Please enter your Admin PIN to continue.
+        </p>
+
+        <div class="form-group">
+          <label for="pinInput">Security PIN</label>
+          <input type="password" id="pinInput" class="form-control" placeholder="Enter PIN" autofocus>
+        </div>
+
+        <div id="pinStatus" style="font-size: 0.825rem; margin-top: 0.5rem; min-height: 1.2rem;"></div>
+      </div>
+      <div class="modal-footer">
+        <a href="/index.html" class="btn btn-outline btn-sm">Cancel / Back</a>
+        <button type="button" id="pinSubmitBtn" class="btn btn-primary btn-sm">Unlock Dashboard</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Admin Controller Script -->
+  <script src="js/manage.js"></script>
+</body>
+</html>
